@@ -1,0 +1,30 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"wandascribe-desc": "Wanda دی AI صلاحیتاں ورت کے وکی متن ترمیم کیتے ادبی مدد فراہم کریندے، Grammarly وانگوں",
+	"wandascribe-panel-title": "WandaScribe لکھائی معاون",
+	"wandascribe-check-spelling": "ہجے جانچو",
+	"wandascribe-check-grammar": "گرامر جانچو",
+	"wandascribe-improve-text": "متن بہتر بݨاؤ",
+	"wandascribe-make-formal": "رسمی بݨاؤ",
+	"wandascribe-make-casual": "غیر رسمی بݨاؤ",
+	"wandascribe-simplify": "سادہ کرو",
+	"wandascribe-expand": "ودھاؤ",
+	"wandascribe-summarize": "خلاصہ کرو",
+	"wandascribe-loading": "AI نال پروسیس تھیندا پیا ہے...",
+	"wandascribe-error": "غلطی تھی ڳئی۔ مہربانی کرکے ول کوشش کرو۔",
+	"wandascribe-no-text-selected": "مدد گھنݨ کیتے مہربانی کرکے کجھ متن چُݨو۔",
+	"wandascribe-apply": "لاگو کرو",
+	"wandascribe-apply-all": "سارے لاگو کرو",
+	"wandascribe-dismiss": "رد کرو",
+	"wandascribe-suggestion": "تجویز",
+	"wandascribe-powered-by-wanda": "Wanda ولوں",
+	"wandascribe-select-text-hint": "لکھائی مدد گھنݨ کیتے ایڈیٹر اِچ متن چُݨو۔",
+	"wandascribe-wanda-not-available": "Wanda ایکسٹینشن دستیاب کائنی یا درست ترتیب ݙتی ڳئی کائنی۔",
+	"wandascribe-no-spelling-errors": "ہجے دی کوئی غلطی کائنی ملی!",
+	"wandascribe-no-changes-needed": "کوئی تبدیلی ضروری کائنی۔",
+	"wandascribe-all-corrections-applied": "ساریاں اصلاحاں لاگو تھی ڳئیاں!"
+}
